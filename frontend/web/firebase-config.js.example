@@ -1,0 +1,7 @@
+self.firebaseConfig = {
+  apiKey: 'YOUR_FIREBASE_WEB_API_KEY',
+  appId: 'YOUR_FIREBASE_WEB_APP_ID',
+  messagingSenderId: 'YOUR_FIREBASE_SENDER_ID',
+  projectId: 'YOUR_FIREBASE_PROJECT_ID',
+  authDomain: 'YOUR_FIREBASE_PROJECT_ID.firebaseapp.com',
+};

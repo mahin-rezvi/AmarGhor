@@ -1,0 +1,16 @@
+.git
+.vercel
+.venv
+.env*
+**/.env*
+*.env
+.idea
+backend/amargor.db
+backend/migrations
+backend/tests
+frontend
+**/__pycache__
+**/.dart_tool
+**/.gradle
+**/build
+**/node_modules

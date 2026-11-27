@@ -1,0 +1,13 @@
+{
+  "name": "AmarGhor — আমারঘর",
+  "short_name": "AmarGhor",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f7f8f5",
+  "theme_color": "#1d6a52",
+  "description": "Find a place to call home with AmarGhor, a rental marketplace made for Bangladesh.",
+  "icons": [
+    { "src": "icons/app_icon_192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/app_icon_512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

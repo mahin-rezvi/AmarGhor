@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "fastapi",
+  "rewrites": [
+    {
+      "source": "/:path((?!api/|health(?:/|$)).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "functions": {
+    "asgi.py": {
+      "maxDuration": 60,
+      "includeFiles": "public/**",
+      "excludeFiles": "{.env*,**/.env*,*.env,frontend/**,.vercel/**,.venv/**,.idea/**,.pytest_cache/**,**/.pytest_cache/**,backend/migrations/**,backend/tests/**,backend/amargor.db,**/__pycache__/**,**/build/**,**/node_modules/**,docker-compose*.yml}"
+    }
+  }
+}

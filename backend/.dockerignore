@@ -1,0 +1,6 @@
+.env
+.venv
+amargor.db
+__pycache__
+*.py[cod]
+.pytest_cache
